@@ -1,0 +1,7 @@
+supply = 12
+led_voltage = 2
+current = 0.02
+
+r = (supply - led_voltage) / current
+
+print("Required Resistor =", r, "Ohms")
