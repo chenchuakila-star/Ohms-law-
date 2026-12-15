@@ -1,0 +1,12 @@
+import math
+
+print("THREE PHASE POWER")
+
+voltage = float(input("Enter line voltage: "))
+current = float(input("Enter line current: "))
+pf = float(input("Enter power factor: "))
+
+power = math.sqrt(3) * voltage * current * pf
+
+print("Three Phase Power =", power, "Watts")
+print("Power in kW =", power / 1000)
