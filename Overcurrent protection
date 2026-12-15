@@ -1,0 +1,11 @@
+print("OVERCURRENT PROTECTION")
+
+rated_current = float(input("Enter rated current: "))
+actual_current = float(input("Enter measured current: "))
+
+if actual_current > rated_current:
+    print("WARNING: Overcurrent detected!")
+    print("Trip signal generated")
+else:
+    print("Normal Current")
+    print("No trip required")
