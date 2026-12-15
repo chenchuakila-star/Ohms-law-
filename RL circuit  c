@@ -1,0 +1,19 @@
+import math
+
+print("RL CIRCUIT SIMULATION")
+
+voltage = float(input("Enter voltage: "))
+resistance = float(input("Enter resistance: "))
+inductance = float(input("Enter inductance in Henry: "))
+
+if resistance > 0 and inductance > 0:
+    tau = inductance / resistance
+
+    for i in range(11):
+        t = i * tau / 2
+        current = (voltage / resistance) * (1 - math.exp(-t/tau))
+
+        print("Time:", round(t, 3),
+              "Current:", round(current, 3), "A")
+else:
+    print("Enter positive R and L values")
