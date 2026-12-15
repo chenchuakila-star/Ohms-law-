@@ -1,0 +1,13 @@
+print("WIND TURBINE POWER")
+
+density = float(input("Enter air density in kg/m3: "))
+area = float(input("Enter swept area in m2: "))
+speed = float(input("Enter wind speed in m/s: "))
+cp = float(input("Enter power coefficient: "))
+
+if density > 0 and area > 0 and speed >= 0 and 0 <= cp <= 0.593:
+    power = 0.5 * density * area * speed**3 * cp
+
+    print("Estimated Power =", power, "Watts")
+else:
+    print("Enter valid values")
