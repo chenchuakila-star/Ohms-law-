@@ -1,0 +1,16 @@
+print("PARALLEL CIRCUIT SIMULATION")
+
+voltage = float(input("Enter supply voltage: "))
+r1 = float(input("Enter R1: "))
+r2 = float(input("Enter R2: "))
+r3 = float(input("Enter R3: "))
+
+if min(r1, r2, r3) > 0:
+    total_r = 1 / (1/r1 + 1/r2 + 1/r3)
+
+    print("Equivalent Resistance =", total_r)
+    print("Current in R1 =", voltage/r1)
+    print("Current in R2 =", voltage/r2)
+    print("Current in R3 =", voltage/r3)
+else:
+    print("Resistance must be positive")
