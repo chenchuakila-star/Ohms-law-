@@ -1,0 +1,14 @@
+print("SMART ENERGY METER")
+
+voltage = float(input("Enter voltage: "))
+current = float(input("Enter current: "))
+hours = float(input("Enter usage hours: "))
+rate = float(input("Enter cost per unit: "))
+
+power = voltage * current
+energy = (power * hours) / 1000
+bill = energy * rate
+
+print("Power:", power, "Watts")
+print("Energy:", energy, "kWh")
+print("Electricity Bill: Rs.", bill)
