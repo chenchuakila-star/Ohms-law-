@@ -1,0 +1,21 @@
+import math
+
+print("RC CHARGING SIMULATION")
+
+voltage = float(input("Enter supply voltage: "))
+resistance = float(input("Enter resistance in ohms: "))
+capacitance = float(input("Enter capacitance in farads: "))
+
+if resistance > 0 and capacitance > 0:
+    tau = resistance * capacitance
+
+    print("Time Constant =", tau, "seconds")
+
+    for i in range(11):
+        t = i * tau / 2
+        vc = voltage * (1 - math.exp(-t/tau))
+
+        print("Time:", round(t, 3),
+              "Capacitor Voltage:", round(vc, 2))
+else:
+    print("R and C must be positive")
