@@ -1,0 +1,16 @@
+print("OVERCURRENT RELAY SIMULATION")
+
+pickup = float(input("Enter pickup current: "))
+current = float(input("Enter fault current: "))
+
+if pickup > 0 and current > pickup:
+    multiple = current / pickup
+
+    # Simplified standard inverse relay model
+    time = 0.14 / (multiple**0.02 - 1)
+
+    print("Overcurrent Detected")
+    print("Current Multiple =", multiple)
+    print("Estimated Trip Time =", time, "seconds")
+else:
+    print("Normal current - No trip")
