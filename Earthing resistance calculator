@@ -1,0 +1,11 @@
+print("EARTHING RESISTANCE CALCULATOR")
+
+voltage = float(input("Enter test voltage: "))
+current = float(input("Enter test current: "))
+
+if current > 0:
+    resistance = voltage / current
+
+    print("Measured Resistance =", resistance, "Ohms")
+else:
+    print("Current must be greater than zero")
