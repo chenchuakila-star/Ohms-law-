@@ -1,0 +1,17 @@
+import math
+
+print("AC WAVEFORM SIMULATION")
+
+voltage = float(input("Enter maximum voltage: "))
+frequency = float(input("Enter frequency: "))
+
+if frequency > 0:
+    for i in range(21):
+        t = i / (20 * frequency)
+        angle = 2 * math.pi * frequency * t
+        v = voltage * math.sin(angle)
+
+        print("Time:", round(t, 4),
+              "Voltage:", round(v, 2), "V")
+else:
+    print("Frequency must be positive")
