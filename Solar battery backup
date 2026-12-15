@@ -1,0 +1,14 @@
+print("SOLAR BATTERY BACKUP")
+
+load = float(input("Enter load in watts: "))
+hours = float(input("Enter backup hours: "))
+voltage = float(input("Enter battery voltage: "))
+dod = float(input("Enter allowable depth of discharge %: "))
+
+if voltage > 0 and 0 < dod <= 100:
+    energy = load * hours
+    capacity = energy / (voltage * (dod / 100))
+
+    print("Required Battery Capacity =", capacity, "Ah")
+else:
+    print("Enter valid values")
