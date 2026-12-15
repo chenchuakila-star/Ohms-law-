@@ -1,0 +1,11 @@
+print("TRANSFORMER VOLTAGE REGULATION")
+
+no_load = float(input("Enter no-load voltage: "))
+full_load = float(input("Enter full-load voltage: "))
+
+if no_load > 0:
+    regulation = ((no_load - full_load) / full_load) * 100
+
+    print("Voltage Regulation =", regulation, "%")
+else:
+    print("Enter valid voltage")
