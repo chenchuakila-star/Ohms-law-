@@ -1,0 +1,8 @@
+print("TRANSMISSION LINE LOSS")
+
+current = float(input("Enter current in amperes: "))
+resistance = float(input("Enter total line resistance in ohms: "))
+
+loss = current**2 * resistance
+
+print("Power Loss =", loss, "Watts")
