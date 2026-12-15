@@ -1,0 +1,15 @@
+import math
+
+print("RLC RESONANCE SIMULATION")
+
+resistance = float(input("Enter resistance: "))
+inductance = float(input("Enter inductance in Henry: "))
+capacitance = float(input("Enter capacitance in Farad: "))
+
+if inductance > 0 and capacitance > 0:
+    frequency = 1 / (2 * math.pi * math.sqrt(inductance * capacitance))
+
+    print("Resistance =", resistance, "Ohms")
+    print("Resonant Frequency =", frequency, "Hz")
+else:
+    print("L and C must be positive")
