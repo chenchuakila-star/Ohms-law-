@@ -1,0 +1,15 @@
+import math
+
+print("HALF WAVE RECTIFIER")
+
+peak = float(input("Enter AC peak voltage: "))
+
+print("Input and Output Voltage")
+
+for i in range(21):
+    angle = 2 * math.pi * i / 20
+    input_v = peak * math.sin(angle)
+    output_v = max(0, input_v)
+
+    print("Input:", round(input_v, 2),
+          "Output:", round(output_v, 2))
