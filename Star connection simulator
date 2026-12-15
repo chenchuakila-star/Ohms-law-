@@ -1,0 +1,7 @@
+import math
+
+phase_voltage = 230
+
+line_voltage = math.sqrt(3) * phase_voltage
+
+print("Star Line Voltage =", line_voltage, "V")
