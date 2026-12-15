@@ -1,0 +1,10 @@
+print("SOLAR PANEL CALCULATOR")
+
+voltage = float(input("Enter panel voltage: "))
+current = float(input("Enter panel current: "))
+panels = int(input("Enter number of panels: "))
+
+power = voltage * current * panels
+
+print("Total Solar Power =", power, "Watts")
+print("Power in kW =", power / 1000)
