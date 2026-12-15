@@ -1,0 +1,19 @@
+print("ELECTRICAL LOAD MANAGEMENT")
+
+total = 0
+
+n = int(input("Enter number of appliances: "))
+
+for i in range(n):
+    power = float(input("Enter appliance power in watts: "))
+    quantity = int(input("Enter quantity: "))
+    total += power * quantity
+
+print("Total Load =", total, "Watts")
+
+if total > 5000:
+    print("High Load")
+elif total > 2000:
+    print("Medium Load")
+else:
+    print("Low Load")
