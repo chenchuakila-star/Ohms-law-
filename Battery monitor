@@ -1,0 +1,15 @@
+print("BATTERY MONITOR")
+
+capacity = float(input("Enter battery capacity in Ah: "))
+soc = float(input("Enter charge percentage: "))
+
+remaining = capacity * soc / 100
+
+print("Remaining Capacity =", remaining, "Ah")
+
+if soc >= 80:
+    print("Battery Status: High")
+elif soc >= 40:
+    print("Battery Status: Medium")
+else:
+    print("Battery Status: Low")
