@@ -1,0 +1,6 @@
+p = float(input("Enter real power: "))
+s = float(input("Enter apparent power: "))
+
+pf = p / s
+
+print("Power factor =", pf)
