@@ -1,0 +1,17 @@
+import math
+
+print("DC MOTOR PERFORMANCE")
+
+voltage = float(input("Enter armature voltage: "))
+current = float(input("Enter armature current: "))
+speed = float(input("Enter motor speed in RPM: "))
+torque = float(input("Enter torque in Nm: "))
+
+input_power = voltage * current
+output_power = (2 * math.pi * speed * torque) / 60
+
+efficiency = (output_power / input_power) * 100
+
+print("Input Power =", input_power, "W")
+print("Output Power =", output_power, "W")
+print("Efficiency =", efficiency, "%")
