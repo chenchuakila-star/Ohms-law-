@@ -1,0 +1,12 @@
+print("SOLAR IRRADIANCE SIMULATION")
+
+rated_power = float(input("Enter rated solar power in watts: "))
+
+if rated_power > 0:
+    for sunlight in range(100, 1100, 100):
+        power = rated_power * sunlight / 1000
+
+        print("Sunlight:", sunlight, "W/m2",
+              "Solar Power:", power, "W")
+else:
+    print("Enter positive rated power")
