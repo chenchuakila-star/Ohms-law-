@@ -1,0 +1,20 @@
+print("SERIES CIRCUIT SIMULATION")
+
+voltage = float(input("Enter supply voltage: "))
+
+r1 = float(input("Enter R1: "))
+r2 = float(input("Enter R2: "))
+r3 = float(input("Enter R3: "))
+
+if min(r1, r2, r3) > 0:
+    total_r = r1 + r2 + r3
+    current = voltage / total_r
+
+    print("Total Resistance =", total_r)
+    print("Circuit Current =", current)
+
+    print("Voltage across R1 =", current * r1)
+    print("Voltage across R2 =", current * r2)
+    print("Voltage across R3 =", current * r3)
+else:
+    print("All resistances must be positive")
