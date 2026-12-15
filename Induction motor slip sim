@@ -1,0 +1,17 @@
+print("INDUCTION MOTOR SIMULATION")
+
+frequency = float(input("Enter frequency: "))
+poles = int(input("Enter number of poles: "))
+
+if frequency > 0 and poles > 0:
+    ns = 120 * frequency / poles
+
+    print("Synchronous Speed =", ns, "RPM")
+
+    for slip in range(0, 11, 2):
+        speed = ns * (1 - slip/100)
+
+        print("Slip:", slip, "%",
+              "Rotor Speed:", speed, "RPM")
+else:
+    print("Enter valid values")
