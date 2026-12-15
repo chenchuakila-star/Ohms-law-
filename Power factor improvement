@@ -1,0 +1,21 @@
+import math
+
+print("POWER FACTOR IMPROVEMENT")
+
+power = float(input("Enter load power in kW: "))
+pf1 = float(input("Enter initial power factor: "))
+pf2 = float(input("Enter target power factor: "))
+voltage = float(input("Enter voltage: "))
+frequency = float(input("Enter frequency: "))
+
+if 0 < pf1 < pf2 <= 1:
+    q1 = power * 1000 * math.tan(math.acos(pf1))
+    q2 = power * 1000 * math.tan(math.acos(pf2))
+
+    qc = q1 - q2
+    capacitance = qc / (2 * math.pi * frequency * voltage**2)
+
+    print("Required capacitor =", capacitance * 1e6, "uF")
+    print("Reactive power =", qc, "VAR")
+else:
+    print("Enter valid power factors.")
