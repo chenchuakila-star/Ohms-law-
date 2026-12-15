@@ -1,0 +1,13 @@
+print("DC CIRCUIT SIMULATION")
+
+voltage = float(input("Enter voltage: "))
+resistance = float(input("Enter resistance: "))
+
+if resistance > 0:
+    current = voltage / resistance
+
+    print("Voltage =", voltage, "V")
+    print("Resistance =", resistance, "Ohms")
+    print("Current =", current, "A")
+else:
+    print("Resistance must be greater than zero")
