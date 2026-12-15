@@ -1,0 +1,14 @@
+print("INDUCTION MOTOR ANALYZER")
+
+frequency = float(input("Enter frequency: "))
+poles = int(input("Enter number of poles: "))
+slip = float(input("Enter slip percentage: "))
+
+if poles > 0 and 0 <= slip < 100:
+    ns = (120 * frequency) / poles
+    nr = ns * (1 - slip / 100)
+
+    print("Synchronous Speed =", ns, "RPM")
+    print("Rotor Speed =", nr, "RPM")
+else:
+    print("Enter valid values")
