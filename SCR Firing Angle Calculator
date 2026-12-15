@@ -1,0 +1,9 @@
+import math
+
+angle = 60
+voltage = 230
+
+output = voltage * (1 + math.cos(math.radians(angle))) / 2
+
+print("Firing Angle =", angle)
+print("Average Output Voltage =", output, "V")
