@@ -1,0 +1,7 @@
+vin = 12
+vz = 5.1
+
+if vin > vz:
+    print("Regulated Voltage =", vz, "V")
+else:
+    print("Zener regulation not possible")
