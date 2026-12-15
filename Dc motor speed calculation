@@ -1,0 +1,7 @@
+n = float(input("Enter speed in RPM: "))
+flux = float(input("Enter initial flux: "))
+new_flux = float(input("Enter new flux: "))
+
+new_speed = n * flux / new_flux
+
+print("New motor speed =", new_speed, "RPM")
