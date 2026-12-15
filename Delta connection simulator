@@ -1,0 +1,5 @@
+phase_voltage = 400
+
+line_voltage = phase_voltage
+
+print("Delta Line Voltage =", line_voltage, "V")
