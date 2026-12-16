@@ -1,0 +1,6 @@
+v = 0.8
+
+if v >= 0.7:
+    print("Diode is ON")
+else:
+    print("Diode is OFF")
