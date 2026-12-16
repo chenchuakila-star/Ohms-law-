@@ -1,0 +1,6 @@
+on_time = 4
+total_time = 10
+
+duty = (on_time / total_time) * 100
+
+print("Duty Cycle =", duty, "%")
