@@ -1,0 +1,6 @@
+frequency = 1000
+bandwidth = 100
+
+q = frequency / bandwidth
+
+print("Q Factor =", q)
