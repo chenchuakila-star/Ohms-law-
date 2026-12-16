@@ -1,0 +1,6 @@
+dc = 10
+ac = 4
+
+ripple = ac / dc
+
+print("Ripple Factor =", ripple)
