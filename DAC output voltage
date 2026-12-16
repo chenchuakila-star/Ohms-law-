@@ -1,0 +1,7 @@
+digital = 128
+vref = 5
+bits = 8
+
+voltage = digital * vref / (2 ** bits)
+
+print("DAC Output =", voltage, "V")
