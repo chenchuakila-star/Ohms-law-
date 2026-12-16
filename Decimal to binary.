@@ -1,0 +1,3 @@
+number = 15
+
+print("Binary =", bin(number)[2:])
