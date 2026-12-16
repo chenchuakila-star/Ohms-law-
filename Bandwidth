@@ -1,0 +1,6 @@
+upper = 5000
+lower = 1000
+
+bandwidth = upper - lower
+
+print("Bandwidth =", bandwidth, "Hz")
