@@ -1,0 +1,6 @@
+a = int(input("Enter A (0 or 1): "))
+b = int(input("Enter B (0 or 1): "))
+
+result = not (a or b)
+
+print("NOR Output:", int(result))
