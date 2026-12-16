@@ -1,0 +1,8 @@
+d = [10, 20, 30, 40]
+
+s1 = int(input("Enter S1 (0 or 1): "))
+s0 = int(input("Enter S0 (0 or 1): "))
+
+select = s1 * 2 + s0
+
+print("Output:", d[select])
