@@ -1,0 +1,7 @@
+xl = 100
+xc = 100
+
+if xl == xc:
+    print("Resonance Occurs")
+else:
+    print("No Resonance")
