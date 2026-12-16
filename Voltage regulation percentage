@@ -1,0 +1,6 @@
+v1 = 230
+v2 = 220
+
+regulation = ((v1 - v2) / v2) * 100
+
+print("Voltage Regulation =", regulation, "%")
