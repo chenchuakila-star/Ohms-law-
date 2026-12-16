@@ -1,0 +1,6 @@
+ic = 20
+ib = 0.2
+
+beta = ic / ib
+
+print("Current Gain =", beta)
