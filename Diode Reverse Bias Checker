@@ -1,0 +1,6 @@
+v = -5
+
+if v < 0:
+    print("Reverse Biased")
+else:
+    print("Forward Biased")
