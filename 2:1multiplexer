@@ -1,0 +1,10 @@
+clc;
+clear;
+
+I0 = input('Enter I0: ');
+I1 = input('Enter I1: ');
+S = input('Enter select line: ');
+
+Y = (~S & I0) | (S & I1);
+
+fprintf('MUX Output = %d\n',Y);
