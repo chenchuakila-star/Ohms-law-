@@ -1,0 +1,11 @@
+clc;
+clear;
+
+I = input('Enter 8 inputs: ');
+S = input('Enter select lines [S2 S1 S0]: ');
+
+n = 4*S(1) + 2*S(2) + S(3) + 1;
+
+Y = I(n);
+
+fprintf('Output = %d\n',Y);
