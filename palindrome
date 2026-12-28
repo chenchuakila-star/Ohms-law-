@@ -1,0 +1,6 @@
+sequence = input ("Enter a sequence =  ")
+reversed_sequence = sequence[::-1]
+if sequence == reverse_sequence:
+    print("Palindrome Sequence.") 
+else:
+    print("Not a Palindrome.")
