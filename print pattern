@@ -1,0 +1,7 @@
+def pattern_print(rows):
+    for i in range(1, rows + 1):
+        print("*" * i)
+# Take input from the user
+rows = int(input("Enter the number of rows: "))
+# Call the function to print the pattern
+pattern_print(rows)
