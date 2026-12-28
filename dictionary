@@ -1,0 +1,12 @@
+# Creating a dictionary
+student = {
+    "name": "John Wick",
+    "age": 28,
+    "major": "Martial Arts and Self Defence.",
+    "university": "Shaolin University"
+}
+# Accessing dictionary values
+print("Name:", student["name"])
+print("Age:", student["age"])
+print("Major:", student["major"])
+print("University:", student["university"])
