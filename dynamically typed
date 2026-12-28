@@ -1,0 +1,7 @@
+# Dynamically typed language example (Python)
+x = 10  # x is an integer
+print(x)
+x = "Ten"  # x is now a string
+print(x)
+x = [10, 20, 30]  # x is now a list
+print(x)
