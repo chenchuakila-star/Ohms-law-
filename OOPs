@@ -1,0 +1,11 @@
+class Car:
+
+    def __init__(self, brand, model):
+        self.brand = brand
+        self.model = model
+    def start_engine(self):
+        print("Engine started.")
+my_car = Car("Ford", "Mustang")
+print(my_car.brand) 
+Output: Ford
+my_car.start_engine() 
